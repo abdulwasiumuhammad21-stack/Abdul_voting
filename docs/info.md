@@ -9,12 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+it's a 3 person voting system using an LED to test the result.
 
 ## How to test
 
-Explain how to use your project
+using LED
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+LED,PUSH BUTTOM
